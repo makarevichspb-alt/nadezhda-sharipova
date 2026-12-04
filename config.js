@@ -19,7 +19,7 @@ window.MARINA_CONFIG = {
 
   telegramUsername: "KompaS_ss_braid",
   whatsappLink: "https://wa.me/79853555863",
-  maxLink: "https://max.ru/",
+  maxLink: "https://max.ru/u/f9LHodD0cOJBXkJLFIWgRNP1P6Qabt1y9bVgV-oISqKujTJs1fO7iV_kOZQ",
 
   // Фирменный портрет из папки assets/
   photoUrl: "./assets/nadezhda-portrait.jpg?v=20261204",
