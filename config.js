@@ -31,6 +31,12 @@ window.MARINA_CONFIG = {
   // 77 = Москва, 50 = Московская область
   showcaseRegions: "77,50",
 
+  // Город/регион агента для динамических вопросов квиза и заголовков
+  cityName: "Москва",
+  cityIn: "в Москву",
+  regionShort: "Москва и МО",
+  quickCities: ["Москва", "Московская обл.", "Ростов-на-Дону"],
+
   // Открытые поля очищены — вся отправка идёт через leadProxyUrl
   telegramBotToken: "",
   telegramChatId: "",
